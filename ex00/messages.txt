@@ -1,0 +1,38 @@
+MESSAGE 1
+- Tool used: ChatGPT
+- Original prompt:
+Write me an email for my boss.
+- Result:
+ChatGPT asked what the email should be about and listed generic examples like requesting a day off or giving a work update.
+- Improved prompt:
+Write a professional email to my manager Marek asking about Lumio's move to Magrathea, including the exact date, time, what employees need to prepare, and what the company will provide.
+- Result:
+ChatGPT generated a polite, structured email addressed to Marek with bullet points asking about the moving date and time, employee preparation, and company support.
+- What made the difference:
+Adding context, the manager's name, and specific questions made the email useful and ready to send.
+
+MESSAGE 2
+- Tool used: ChatGPT
+- Original prompt:
+Dinner idea.
+- Result:
+ChatGPT suggested creamy garlic chicken with rice and salad without knowing my household size, children's ages, or time limit.
+- Improved prompt:
+Suggest a quick dinner for my household of four people, including two children aged 9 and 6. We are moving house and have many boxes to unpack, so I need a meal that takes no more than 30 minutes to prepare.
+- Result:
+ChatGPT recommended one-pan chicken fajita wraps taking 20-25 minutes, complete with kid-friendly tips and a short shopping checklist.
+- What made the difference:
+Adding my family situation and the 30-minute time limit made the meal suggestion practical for moving day.
+
+MESSAGE 3
+- Tool used: ChatGPT
+- Original prompt:
+Explain pensions.
+- Result:
+ChatGPT gave a detailed adult overview covering state, workplace, and private pensions along with Jordan's Social Security system.
+- Improved prompt:
+Explain pensions in very simple words to my 9-year-old child, who wants to understand why their grandmother no longer works. Use an easy example.
+- Result:
+ChatGPT explained pensions in simple, kid-friendly language using a piggy bank example and a short quiz question.
+- What made the difference:
+Specifying that the audience was a 9-year-old child and asking for simple words made the explanation easy to understand.
