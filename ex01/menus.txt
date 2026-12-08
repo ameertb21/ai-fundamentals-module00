@@ -1,58 +1,61 @@
 FOOD SPOTTED IN THE FRIDGE
-
-- Dairy: Skyr yogurt, milk, almond milk, cream cheese (St Moret), cheese, assorted yogurt tubs.
-- Eggs: A carton of eggs.
-- Meat: Packaged sliced meat, possibly ham.
-- Vegetables: Lettuce, cherry tomatoes, regular tomatoes, grated carrots, carrots, red and green bell peppers.
-- Fruit: Strawberries, grapes, apples, pears and oranges.
-- Other fresh foods: Prepared salad and cut fruit.
-- Condiments: Ketchup, mustard, mayonnaise, pickles, salad dressing and other sauces.
-- Drinks: Orange juice, sparkling water, still water and Coca-Cola.
-
+- Skyr yogurt
+- Strawberries
+- Grapes
+- Apples and oranges
+- Melon pieces
+- Lettuce and mixed salad leaves
+- Fresh tomatoes and cherry tomatoes
+- Carrots and shredded carrots
+- Red and green bell peppers
+- Eggs
+- Sliced ham and other cold cuts
+- Cheese slices and cheese spread (St Moret)
+- Other yogurt and dairy products
+- Milk
+- Orange juice
+- Pickles and various condiments (including ketchup and mustard)
+- Almond milk (will NOT be used on Day 3)
 
 DINNERS FOR THE NEXT 5 DAYS
 
 | Day | Dish | People | Fridge items used | Preparation time |
 |-----|------|--------|-------------------|------------------|
-| Day 1 | Cheesy ham and tomato omelettes with fresh green salad and strawberries | 4 | Eggs, sliced ham, cheese, cherry tomatoes, lettuce, carrots, strawberries | 20 minutes |
-| Day 2 | Creamy tomato and ham pasta with a fresh lettuce and carrot salad, plus apples | 4 | Sliced ham, cherry tomatoes, cream cheese, milk, lettuce, carrots, apples | 25 minutes |
-| Day 3 | Mild chicken and vegetable rice skillet with fresh cucumber and lettuce salad, plus oranges | 5 | Carrots, red and green peppers, tomatoes, lettuce, fruit | 30 minutes |
-| Day 4 | Ham and cheese vegetable wraps with yogurt dip and fresh grapes | 4 | Sliced ham, cheese, cream cheese, lettuce, grated carrots, tomatoes, yogurt, grapes | 20 minutes |
-| Day 5 | Homemade mini pita pizzas with cheese, tomato, ham and peppers, served with fresh fruit | 4 | Cheese, cherry tomatoes, sliced ham, red and green peppers, fruit | 25 minutes |
-
+| Day 1 | Grilled ham and cheese sandwiches with fresh tomato and lettuce salad, plus strawberries | 4 | Ham, cheese, tomatoes, lettuce, strawberries | 15 minutes |
+| Day 2 | Creamy tomato and ham pasta with St Moret cheese, served with a fresh salad | 4 | Tomatoes, ham, St Moret, lettuce, cherry tomatoes | 20 minutes |
+| Day 3 | Nut-free chicken, carrot and bell pepper rice skillet, served with fresh tomato salad and grapes | 5 | Carrots, red and green peppers, tomatoes, eggs, lettuce, grapes | 25 minutes |
+| Day 4 | Cheesy ham and vegetable omelette with quick pan-fried potatoes and fresh apple slices | 4 | Eggs, ham, cheese, peppers, carrots, apples | 25 minutes |
+| Day 5 | Homemade mini pita pizzas with tomato sauce, ham and cheese, served with fresh salad and melon | 4 | Ham, cheese, tomatoes, lettuce, melon | 20 minutes |
 
 SHOPPING LIST
 
-Aisle: Meat and Poultry
-
-| Item | Estimated price (JOD) |
+Aisle: Bakery
+| Item | Estimated price (euro) |
 |------|-----------------------|
-| Chicken breast or boneless thighs (1.2 kg) | 6.00 |
+| Bread for grilled sandwiches | €2.00 |
+| Small pita breads for pizzas | €2.50 |
 
-Aisle: Pasta, Rice and Bakery
-
-| Item | Estimated price (JOD) |
+Aisle: Pasta and Rice
+| Item | Estimated price (euro) |
 |------|-----------------------|
-| Pasta (500 g) | 1.00 |
-| Rice (1 kg) | 1.50 |
-| Tortilla wraps (1 pack) | 1.50 |
-| Small pita breads (1 pack) | 1.00 |
+| Pasta (500g) | €1.50 |
+| Quick-cooking rice (500g) | €2.00 |
 
-Aisle: Dairy and Refrigerated
-
-| Item | Estimated price (JOD) |
+Aisle: Meat
+| Item | Estimated price (euro) |
 |------|-----------------------|
-| Extra grated cheese (400 g) | 3.00 |
+| Chicken breast (700–800g) | €8.00 |
 
-Aisle: Fresh Fruit and Vegetables
-
-| Item | Estimated price (JOD) |
+Aisle: Canned and Packaged Foods
+| Item | Estimated price (euro) |
 |------|-----------------------|
-| Cucumbers (2-3) | 0.80 |
-| Onions (1 kg) | 0.80 |
-| Garlic (1 bulb) | 0.30 |
-| Extra tomatoes (if needed) | 1.00 |
+| Tomato passata (500g) | €1.50 |
 
-Total: 16.90 JOD
+Aisle: Fresh Produce
+| Item | Estimated price (euro) |
+|------|-----------------------|
+| Potatoes (1kg) | €2.00 |
+| Onions (500g) | €1.50 |
+| Garlic (1 bulb) | €0.60 |
 
-Remaining budget: 28.10 JOD
+Total: €21.60 euro
